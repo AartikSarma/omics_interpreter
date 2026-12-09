@@ -1,5 +1,7 @@
 # Omics interpreter
 
+> **Deprecated.** This project was built as a prototype for a 2025 Bits in Bio hackathon and is no longer maintained. Its model IDs, literature-search code, and dependencies are out of date, and the code may no longer run as written. The repository remains available for reference.
+
 An LLM-powered pipeline to find and summarize relevant papers to interpret the results of omics analyses. 
 
 ## Features
